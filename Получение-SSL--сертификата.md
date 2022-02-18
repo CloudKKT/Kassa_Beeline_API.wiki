@@ -17,7 +17,7 @@ SSL сертификаты используются для установки б
     Windows10-[Win64 OpenSSL v3.0.0](https://slproweb.com/products/Win32OpenSSL.html) <br />
 
     Генерация приватного ключа для подписи<br />
-      openssl genrsa -passout pass:1111 -out client.key 2048<br />
+      openssl genrsa -aes128 -passout pass:1111 -out client.key 2048<br />
     Команда на генерацию CSR, после запуска нужно последовательный ввести Актуальные данные латиницей<br />
       openssl req -new -key client.key -out client.csr<br />
 
